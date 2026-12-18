@@ -1,0 +1,240 @@
+timestamp_utc,model_requested,model_returned,item_id,verb,dimension,x,y,prediction,status,raw_content,elapsed_seconds,prompt_version,temperature,max_tokens,input_tokens,output_tokens,error
+2026-12-16T15:49:15.999447+00:00,gemma-4-31B-it,gemma-4-31B-it,AG110700,challenge,Perspective(so),justice,lawyer,,invalid_label,null,1.388,contextual_v1_reconstructed_2026_12_09,0,256,152,256,
+2026-12-16T15:49:18.893424+00:00,glm-5.3-flash,glm-5.3-flash,AG110700,challenge,Perspective(so),justice,lawyer,Negative,ok,Negative,1.544,contextual_v1_reconstructed_2026_12_09,0,256,139,233,
+2026-12-16T15:49:21.941434+00:00,gpt-oss-120b,gpt-oss-120b,AG110700,challenge,Perspective(so),justice,lawyer,Negative,ok,Negative,0.669,contextual_v1_reconstructed_2026_12_09,0,256,195,109,
+2026-12-16T15:49:24.111077+00:00,qwen3.8-27b,qwen3.8-27b,AG110700,challenge,Perspective(so),justice,lawyer,Negative,ok,"
+
+Negative",2.799,contextual_v1_reconstructed_2026_12_09,0,256,145,231,
+2026-12-16T16:11:24.701869+00:00,gemma-4-31B-it,gemma-4-31B-it,AG110700,challenge,Perspective(so),justice,lawyer,Negative,ok,Negative,5.943,contextual_v1_reconstructed_2026_12_09,0,512,152,283,
+2026-12-16T16:12:21.805624+00:00,gemma-4-31B-it,gemma-4-31B-it,AG040110,challenge,Perspective(so),Britain,rich countries,,invalid_label,null,2.851,contextual_v1_reconstructed_2026_12_09,0,512,152,512,
+2026-12-16T16:12:26.161048+00:00,gemma-4-31B-it,gemma-4-31B-it,AG090255,protect,Effect(o),exercise,heart,Positive,ok,Positive,1.111,contextual_v1_reconstructed_2026_12_09,0,512,125,202,
+2026-12-16T16:12:28.776089+00:00,gemma-4-31B-it,gemma-4-31B-it,AG099488,protect,Effect(o),forces,polling places,Positive,ok,Positive,1.286,contextual_v1_reconstructed_2026_12_09,0,512,134,238,
+2026-12-16T16:12:31.562788+00:00,gemma-4-31B-it,gemma-4-31B-it,AG073190,challenge,Perspective(so),coach,players,Positive,ok,Positive,2.469,contextual_v1_reconstructed_2026_12_09,0,512,159,466,
+2026-12-16T16:12:35.537047+00:00,gemma-4-31B-it,gemma-4-31B-it,AG103230,challenge,Perspective(so),Finance Minister,Chirac,Negative,ok,Negative,1.976,contextual_v1_reconstructed_2026_12_09,0,512,160,333,
+2026-12-16T16:12:39.014394+00:00,gemma-4-31B-it,gemma-4-31B-it,AG005541,treat,Perspective(so),captors,journalist,Positive,ok,Positive,1.638,contextual_v1_reconstructed_2026_12_09,0,512,173,345,
+2026-12-16T16:12:42.154586+00:00,gemma-4-31B-it,gemma-4-31B-it,AG045852,treat,Perspective(so),men,young girls,Negative,ok,Negative,1.195,contextual_v1_reconstructed_2026_12_09,0,512,173,243,
+2026-12-16T16:12:44.855627+00:00,gemma-4-31B-it,gemma-4-31B-it,AG055473,refuse,Perspective(so),judge,document request,Negative,ok,Negative,1.357,contextual_v1_reconstructed_2026_12_09,0,512,148,264,
+2026-12-16T16:12:47.715700+00:00,gemma-4-31B-it,gemma-4-31B-it,AG049259,challenge,Perspective(so),judge,executive reasoning,Negative,ok,Negative,1.266,contextual_v1_reconstructed_2026_12_09,0,512,133,245,
+2026-12-16T16:12:50.483745+00:00,gemma-4-31B-it,gemma-4-31B-it,AG084002,refuse,Perspective(so),directors,meeting request,Negative,ok,Negative,1.16,contextual_v1_reconstructed_2026_12_09,0,512,160,224,
+2026-12-16T16:12:53.145251+00:00,gemma-4-31B-it,gemma-4-31B-it,AG091841,refuse,Effect(o),he,offer of rest,Negative,ok,Negative,1.673,contextual_v1_reconstructed_2026_12_09,0,512,139,325,
+2026-12-16T16:12:56.320044+00:00,gemma-4-31B-it,gemma-4-31B-it,AG095632,challenge,Perspective(so),researchers,Bush win,Negative,ok,Negative,1.775,contextual_v1_reconstructed_2026_12_09,0,512,120,180,
+2026-12-16T16:12:59.600797+00:00,gemma-4-31B-it,gemma-4-31B-it,AG048310,expose,Effect(o),Arsenal,England weakness,Negative,ok,Negative,2.488,contextual_v1_reconstructed_2026_12_09,0,512,141,442,
+2026-12-16T16:13:03.590879+00:00,gemma-4-31B-it,gemma-4-31B-it,AG076171,refuse,Perspective(so),PM,Iraq kidnapping,Negative,ok,Negative,1.674,contextual_v1_reconstructed_2026_12_09,0,512,145,315,
+2026-12-16T16:13:06.768394+00:00,gemma-4-31B-it,gemma-4-31B-it,AG116102,treat,Perspective(so),North Korea,sanctions,Negative,ok,Negative,2.591,contextual_v1_reconstructed_2026_12_09,0,512,169,238,
+2026-12-16T16:13:10.862324+00:00,gemma-4-31B-it,gemma-4-31B-it,AG070481,expose,Effect(o),hacking,personal data,Negative,ok,Negative,1.569,contextual_v1_reconstructed_2026_12_09,0,512,147,268,
+2026-12-16T16:13:13.937125+00:00,gemma-4-31B-it,gemma-4-31B-it,AG113748,expose,Effect(o),police,piracy site user names,Negative,ok,Negative,2.04,contextual_v1_reconstructed_2026_12_09,0,512,150,342,
+2026-12-16T16:13:17.480677+00:00,gemma-4-31B-it,gemma-4-31B-it,AG039773,expose,Effect(o),bill,consumers,Negative,ok,Negative,1.299,contextual_v1_reconstructed_2026_12_09,0,512,152,210,
+2026-12-16T16:13:20.284927+00:00,gemma-4-31B-it,gemma-4-31B-it,AG118490,treat,Perspective(so),companies,stock options,,invalid_label,null,2.898,contextual_v1_reconstructed_2026_12_09,0,512,145,512,
+2026-12-16T16:13:24.684316+00:00,gemma-4-31B-it,gemma-4-31B-it,AG076107,refuse,Effect(o),Tylor,beathalyzer test,,invalid_label,null,2.902,contextual_v1_reconstructed_2026_12_09,0,512,146,512,
+2026-12-16T16:13:29.088102+00:00,gemma-4-31B-it,gemma-4-31B-it,AG014818,protect,Effect(o),troops,cease-fire observers,Positive,ok,Positive,1.571,contextual_v1_reconstructed_2026_12_09,0,512,152,260,
+2026-12-16T16:13:32.163198+00:00,gemma-4-31B-it,gemma-4-31B-it,AG025156,treat,Effect(o),surgeon,injured child,Positive,ok,Positive,1.669,contextual_v1_reconstructed_2026_12_09,0,512,139,274,
+2026-12-16T16:13:35.337262+00:00,gemma-4-31B-it,gemma-4-31B-it,AG071162,expose,Effect(o),trials,abusive culture,Negative,ok,Negative,2.184,contextual_v1_reconstructed_2026_12_09,0,512,160,387,
+2026-12-16T16:13:39.025437+00:00,gemma-4-31B-it,gemma-4-31B-it,AG010575,protect,Effect(o),technology,aircraft,Positive,ok,Positive,1.156,contextual_v1_reconstructed_2026_12_09,0,512,149,204,
+2026-12-16T16:13:41.684524+00:00,gemma-4-31B-it,gemma-4-31B-it,AG063604,protect,Effect(o),GOP,majority,Positive,ok,Positive,1.672,contextual_v1_reconstructed_2026_12_09,0,512,151,293,
+2026-12-16T16:13:44.861683+00:00,gemma-4-31B-it,gemma-4-31B-it,AG024117,challenge,Perspective(so),boxer,boxer,,invalid_label,null,3.205,contextual_v1_reconstructed_2026_12_09,0,512,153,512,
+2026-12-16T16:13:49.572713+00:00,gemma-4-31B-it,gemma-4-31B-it,AG011128,refuse,Perspective(so),NCAA,reinstatement request,Negative,ok,Negative,1.565,contextual_v1_reconstructed_2026_12_09,0,512,144,254,
+2026-12-16T16:13:52.640257+00:00,gemma-4-31B-it,gemma-4-31B-it,AG077738,expose,Effect(o),security hole,Gmail mailboxes,Negative,ok,Negative,1.263,contextual_v1_reconstructed_2026_12_09,0,512,150,216,
+2026-12-16T16:13:55.405902+00:00,gemma-4-31B-it,gemma-4-31B-it,AG029445,expose,Effect(o),security flaw,PCs,Negative,ok,Negative,1.161,contextual_v1_reconstructed_2026_12_09,0,512,129,231,
+2026-12-16T16:13:58.068401+00:00,gemma-4-31B-it,gemma-4-31B-it,AG097119,treat,Perspective(so),captors,hostage,Positive,ok,Positive,1.132,contextual_v1_reconstructed_2026_12_09,0,512,141,230,
+2026-12-16T16:14:00.704240+00:00,gemma-4-31B-it,gemma-4-31B-it,AG019349,treat,Perspective(so),policemen,doctor,Positive,ok,Positive,1.187,contextual_v1_reconstructed_2026_12_09,0,512,154,219,
+2026-12-16T16:14:03.395557+00:00,gemma-4-31B-it,gemma-4-31B-it,AG013047,refuse,Perspective(so),China,entry for politician,Negative,ok,Negative,1.364,contextual_v1_reconstructed_2026_12_09,0,512,140,254,
+2026-12-16T16:14:06.263675+00:00,gemma-4-31B-it,gemma-4-31B-it,AG099487,protect,Effect(o),dolphins,swimmers,Positive,ok,Positive,1.157,contextual_v1_reconstructed_2026_12_09,0,512,150,228,
+2026-12-16T16:14:08.923756+00:00,gemma-4-31B-it,gemma-4-31B-it,AG090354,treat,Effect(o),doctor,Arafat,Positive,ok,Positive,3.005,contextual_v1_reconstructed_2026_12_09,0,512,143,368,
+2026-12-16T16:14:13.431843+00:00,gemma-4-31B-it,gemma-4-31B-it,AG051837,challenge,Perspective(so),Google,Amazon,Negative,ok,Negative,1.818,contextual_v1_reconstructed_2026_12_09,0,512,148,337,
+2026-12-16T16:14:16.752294+00:00,gemma-4-31B-it,gemma-4-31B-it,AG016784,expose,Effect(o),terror wave,intelligence capability,Negative,ok,Negative,1.317,contextual_v1_reconstructed_2026_12_09,0,512,131,231,
+2026-12-16T16:14:19.575204+00:00,gemma-4-31B-it,gemma-4-31B-it,AG005571,protect,Effect(o),federal board,civil liberties,Positive,ok,Positive,1.28,contextual_v1_reconstructed_2026_12_09,0,512,143,258,
+2026-12-16T16:14:22.361068+00:00,gemma-4-31B-it,gemma-4-31B-it,AG106565,protect,Effect(o),policies,fish,Positive,ok,Positive,1.341,contextual_v1_reconstructed_2026_12_09,0,512,126,208,
+2026-12-16T16:14:25.204563+00:00,gemma-4-31B-it,gemma-4-31B-it,AG014624,refuse,Perspective(so),France,militants demands,Negative,ok,Negative,1.365,contextual_v1_reconstructed_2026_12_09,0,512,157,255,
+2026-12-16T16:14:28.075532+00:00,glm-5.3-flash,glm-5.3-flash,AG040110,challenge,Perspective(so),Britain,rich countries,Positive,ok,Positive,2.078,contextual_v1_reconstructed_2026_12_09,0,512,141,309,
+2026-12-16T16:14:31.659130+00:00,glm-5.3-flash,glm-5.3-flash,AG090255,protect,Effect(o),exercise,heart,Positive,ok,Positive,0.849,contextual_v1_reconstructed_2026_12_09,0,512,114,78,
+2026-12-16T16:14:34.013500+00:00,glm-5.3-flash,glm-5.3-flash,AG099488,protect,Effect(o),forces,polling places,Negative,ok,Negative,2.694,contextual_v1_reconstructed_2026_12_09,0,512,124,461,
+2026-12-16T16:14:38.210897+00:00,glm-5.3-flash,glm-5.3-flash,AG073190,challenge,Perspective(so),coach,players,,invalid_label,null,3.001,contextual_v1_reconstructed_2026_12_09,0,512,152,512,
+2026-12-16T16:14:42.717909+00:00,glm-5.3-flash,glm-5.3-flash,AG103230,challenge,Perspective(so),Finance Minister,Chirac,Negative,ok,Negative,1.284,contextual_v1_reconstructed_2026_12_09,0,512,150,173,
+2026-12-16T16:14:45.506588+00:00,glm-5.3-flash,glm-5.3-flash,AG005541,treat,Perspective(so),captors,journalist,Positive,ok,Positive,1.03,contextual_v1_reconstructed_2026_12_09,0,512,161,116,
+2026-12-16T16:14:48.042186+00:00,glm-5.3-flash,glm-5.3-flash,AG045852,treat,Perspective(so),men,young girls,Negative,ok,Negative,0.748,contextual_v1_reconstructed_2026_12_09,0,512,167,52,
+2026-12-16T16:14:50.294709+00:00,glm-5.3-flash,glm-5.3-flash,AG055473,refuse,Perspective(so),judge,document request,Negative,ok,Negative,1.26,contextual_v1_reconstructed_2026_12_09,0,512,137,143,
+2026-12-16T16:14:53.060481+00:00,glm-5.3-flash,glm-5.3-flash,AG049259,challenge,Perspective(so),judge,executive reasoning,Negative,ok,Negative,1.259,contextual_v1_reconstructed_2026_12_09,0,512,123,127,
+2026-12-16T16:14:55.822007+00:00,glm-5.3-flash,glm-5.3-flash,AG084002,refuse,Perspective(so),directors,meeting request,Negative,ok,Negative,1.058,contextual_v1_reconstructed_2026_12_09,0,512,150,115,
+2026-12-16T16:14:58.381535+00:00,glm-5.3-flash,glm-5.3-flash,AG091841,refuse,Effect(o),he,offer of rest,Negative,ok,Negative,1.673,contextual_v1_reconstructed_2026_12_09,0,512,128,232,
+2026-12-16T16:15:01.558232+00:00,glm-5.3-flash,glm-5.3-flash,AG095632,challenge,Perspective(so),researchers,Bush win,Negative,ok,Negative,1.057,contextual_v1_reconstructed_2026_12_09,0,512,110,103,
+2026-12-16T16:15:04.117738+00:00,glm-5.3-flash,glm-5.3-flash,AG048310,expose,Effect(o),Arsenal,England weakness,Negative,ok,Negative,2.9,contextual_v1_reconstructed_2026_12_09,0,512,131,499,
+2026-12-16T16:15:08.519985+00:00,glm-5.3-flash,glm-5.3-flash,AG076171,refuse,Perspective(so),PM,Iraq kidnapping,Negative,ok,Negative,1.365,contextual_v1_reconstructed_2026_12_09,0,512,135,174,
+2026-12-16T16:15:11.388141+00:00,glm-5.3-flash,glm-5.3-flash,AG116102,treat,Perspective(so),North Korea,sanctions,Negative,ok,Negative,0.749,contextual_v1_reconstructed_2026_12_09,0,512,156,71,
+2026-12-16T16:15:13.639796+00:00,glm-5.3-flash,glm-5.3-flash,AG070481,expose,Effect(o),hacking,personal data,Negative,ok,Negative,0.956,contextual_v1_reconstructed_2026_12_09,0,512,132,115,
+2026-12-16T16:15:16.098909+00:00,glm-5.3-flash,glm-5.3-flash,AG113748,expose,Effect(o),police,piracy site user names,Negative,ok,Negative,1.056,contextual_v1_reconstructed_2026_12_09,0,512,139,113,
+2026-12-16T16:15:18.658427+00:00,glm-5.3-flash,glm-5.3-flash,AG039773,expose,Effect(o),bill,consumers,Negative,ok,Negative,0.852,contextual_v1_reconstructed_2026_12_09,0,512,143,104,
+2026-12-16T16:15:21.016297+00:00,glm-5.3-flash,glm-5.3-flash,AG118490,treat,Perspective(so),companies,stock options,Negative,ok,Negative,1.566,contextual_v1_reconstructed_2026_12_09,0,512,134,219,
+2026-12-16T16:15:24.086156+00:00,glm-5.3-flash,glm-5.3-flash,AG076107,refuse,Effect(o),Tylor,beathalyzer test,Negative,ok,Negative,3.412,contextual_v1_reconstructed_2026_12_09,0,512,133,363,
+2026-12-16T16:15:28.998957+00:00,glm-5.3-flash,glm-5.3-flash,AG014818,protect,Effect(o),troops,cease-fire observers,Positive,ok,Positive,1.161,contextual_v1_reconstructed_2026_12_09,0,512,137,42,
+2026-12-16T16:15:31.665557+00:00,glm-5.3-flash,glm-5.3-flash,AG025156,treat,Effect(o),surgeon,injured child,,invalid_label,null,3.717,contextual_v1_reconstructed_2026_12_09,0,512,127,512,
+2026-12-16T16:15:36.884293+00:00,glm-5.3-flash,glm-5.3-flash,AG071162,expose,Effect(o),trials,abusive culture,,invalid_label,null,3.311,contextual_v1_reconstructed_2026_12_09,0,512,148,512,
+2026-12-16T16:15:41.700752+00:00,glm-5.3-flash,glm-5.3-flash,AG010575,protect,Effect(o),technology,aircraft,Positive,ok,Positive,0.848,contextual_v1_reconstructed_2026_12_09,0,512,140,78,
+2026-12-16T16:15:44.050779+00:00,glm-5.3-flash,glm-5.3-flash,AG063604,protect,Effect(o),GOP,majority,Positive,ok,Positive,1.164,contextual_v1_reconstructed_2026_12_09,0,512,141,135,
+2026-12-16T16:15:46.720114+00:00,glm-5.3-flash,glm-5.3-flash,AG024117,challenge,Perspective(so),boxer,boxer,Neutral,ok,Neutral,1.77,contextual_v1_reconstructed_2026_12_09,0,512,144,155,
+2026-12-16T16:15:49.990735+00:00,glm-5.3-flash,glm-5.3-flash,AG011128,refuse,Perspective(so),NCAA,reinstatement request,Negative,ok,Negative,0.871,contextual_v1_reconstructed_2026_12_09,0,512,136,96,
+2026-12-16T16:15:52.367187+00:00,glm-5.3-flash,glm-5.3-flash,AG077738,expose,Effect(o),security hole,Gmail mailboxes,Negative,ok,Negative,1.245,contextual_v1_reconstructed_2026_12_09,0,512,140,141,
+2026-12-16T16:15:55.117659+00:00,glm-5.3-flash,glm-5.3-flash,AG029445,expose,Effect(o),security flaw,PCs,Negative,ok,Negative,1.258,contextual_v1_reconstructed_2026_12_09,0,512,119,87,
+2026-12-16T16:15:57.878190+00:00,glm-5.3-flash,glm-5.3-flash,AG097119,treat,Perspective(so),captors,hostage,Positive,ok,Positive,1.158,contextual_v1_reconstructed_2026_12_09,0,512,130,106,
+2026-12-16T16:16:00.542327+00:00,glm-5.3-flash,glm-5.3-flash,AG019349,treat,Perspective(so),policemen,doctor,Positive,ok,Positive,1.159,contextual_v1_reconstructed_2026_12_09,0,512,148,137,
+2026-12-16T16:16:03.207216+00:00,glm-5.3-flash,glm-5.3-flash,AG013047,refuse,Perspective(so),China,entry for politician,Negative,ok,Negative,1.156,contextual_v1_reconstructed_2026_12_09,0,512,129,115,
+2026-12-16T16:16:05.866127+00:00,glm-5.3-flash,glm-5.3-flash,AG099487,protect,Effect(o),dolphins,swimmers,Positive,ok,Positive,0.75,contextual_v1_reconstructed_2026_12_09,0,512,142,63,
+2026-12-16T16:16:08.122119+00:00,glm-5.3-flash,glm-5.3-flash,AG090354,treat,Effect(o),doctor,Arafat,Negative,ok,Negative,1.771,contextual_v1_reconstructed_2026_12_09,0,512,132,279,
+2026-12-16T16:16:11.398975+00:00,glm-5.3-flash,glm-5.3-flash,AG051837,challenge,Perspective(so),Google,Amazon,,invalid_label,null,3.512,contextual_v1_reconstructed_2026_12_09,0,512,136,512,
+2026-12-16T16:16:16.416327+00:00,glm-5.3-flash,glm-5.3-flash,AG016784,expose,Effect(o),terror wave,intelligence capability,Negative,ok,Negative,0.644,contextual_v1_reconstructed_2026_12_09,0,512,120,49,
+2026-12-16T16:16:18.563716+00:00,glm-5.3-flash,glm-5.3-flash,AG005571,protect,Effect(o),federal board,civil liberties,Positive,ok,Positive,0.846,contextual_v1_reconstructed_2026_12_09,0,512,131,87,
+2026-12-16T16:16:20.915752+00:00,glm-5.3-flash,glm-5.3-flash,AG106565,protect,Effect(o),policies,fish,Positive,ok,Positive,1.368,contextual_v1_reconstructed_2026_12_09,0,512,115,197,
+2026-12-16T16:16:23.789581+00:00,glm-5.3-flash,glm-5.3-flash,AG014624,refuse,Perspective(so),France,militants demands,Negative,ok,Negative,1.053,contextual_v1_reconstructed_2026_12_09,0,512,148,118,
+2026-12-16T16:16:26.343272+00:00,gpt-oss-120b,gpt-oss-120b,AG040110,challenge,Perspective(so),Britain,rich countries,Positive,ok,Positive,0.854,contextual_v1_reconstructed_2026_12_09,0,512,198,163,
+2026-12-16T16:16:28.702131+00:00,gpt-oss-120b,gpt-oss-120b,AG090255,protect,Effect(o),exercise,heart,Positive,ok,Positive,0.647,contextual_v1_reconstructed_2026_12_09,0,512,169,86,
+2026-12-16T16:16:30.853223+00:00,gpt-oss-120b,gpt-oss-120b,AG099488,protect,Effect(o),forces,polling places,Negative,ok,Negative,1.773,contextual_v1_reconstructed_2026_12_09,0,512,179,179,
+2026-12-16T16:16:34.130440+00:00,gpt-oss-120b,gpt-oss-120b,AG073190,challenge,Perspective(so),coach,players,Positive,ok,Positive,0.748,contextual_v1_reconstructed_2026_12_09,0,512,205,123,
+2026-12-16T16:16:36.379868+00:00,gpt-oss-120b,gpt-oss-120b,AG103230,challenge,Perspective(so),Finance Minister,Chirac,Neutral,ok,Neutral,1.059,contextual_v1_reconstructed_2026_12_09,0,512,203,207,
+2026-12-16T16:16:38.940644+00:00,gpt-oss-120b,gpt-oss-120b,AG005541,treat,Perspective(so),captors,journalist,Positive,ok,Positive,0.446,contextual_v1_reconstructed_2026_12_09,0,512,218,59,
+2026-12-16T16:16:40.890135+00:00,gpt-oss-120b,gpt-oss-120b,AG045852,treat,Perspective(so),men,young girls,Negative,ok,Negative,0.542,contextual_v1_reconstructed_2026_12_09,0,512,220,79,
+2026-12-16T16:16:42.935055+00:00,gpt-oss-120b,gpt-oss-120b,AG055473,refuse,Perspective(so),judge,document request,Negative,ok,Negative,0.75,contextual_v1_reconstructed_2026_12_09,0,512,193,91,
+2026-12-16T16:16:45.191089+00:00,gpt-oss-120b,gpt-oss-120b,AG049259,challenge,Perspective(so),judge,executive reasoning,Negative,ok,Negative,0.643,contextual_v1_reconstructed_2026_12_09,0,512,179,97,
+2026-12-16T16:16:47.337316+00:00,gpt-oss-120b,gpt-oss-120b,AG084002,refuse,Perspective(so),directors,meeting request,Negative,ok,Negative,0.546,contextual_v1_reconstructed_2026_12_09,0,512,206,69,
+2026-12-16T16:16:49.387827+00:00,gpt-oss-120b,gpt-oss-120b,AG091841,refuse,Effect(o),he,offer of rest,Negative,ok,Negative,0.85,contextual_v1_reconstructed_2026_12_09,0,512,183,145,
+2026-12-16T16:16:51.739567+00:00,gpt-oss-120b,gpt-oss-120b,AG095632,challenge,Perspective(so),researchers,Bush win,Negative,ok,Negative,0.546,contextual_v1_reconstructed_2026_12_09,0,512,166,79,
+2026-12-16T16:16:53.790098+00:00,gpt-oss-120b,gpt-oss-120b,AG048310,expose,Effect(o),Arsenal,England weakness,Negative,ok,Negative,0.955,contextual_v1_reconstructed_2026_12_09,0,512,186,177,
+2026-12-16T16:16:56.250661+00:00,gpt-oss-120b,gpt-oss-120b,AG076171,refuse,Perspective(so),PM,Iraq kidnapping,Negative,ok,Negative,0.65,contextual_v1_reconstructed_2026_12_09,0,512,192,105,
+2026-12-16T16:16:58.406477+00:00,gpt-oss-120b,gpt-oss-120b,AG116102,treat,Perspective(so),North Korea,sanctions,Negative,ok,Negative,0.536,contextual_v1_reconstructed_2026_12_09,0,512,215,70,
+2026-12-16T16:17:00.445421+00:00,gpt-oss-120b,gpt-oss-120b,AG070481,expose,Effect(o),hacking,personal data,Negative,ok,Negative,0.749,contextual_v1_reconstructed_2026_12_09,0,512,187,107,
+2026-12-16T16:17:02.694790+00:00,gpt-oss-120b,gpt-oss-120b,AG113748,expose,Effect(o),police,piracy site user names,Negative,ok,Negative,0.549,contextual_v1_reconstructed_2026_12_09,0,512,194,70,
+2026-12-16T16:17:04.745654+00:00,gpt-oss-120b,gpt-oss-120b,AG039773,expose,Effect(o),bill,consumers,Negative,ok,Negative,0.445,contextual_v1_reconstructed_2026_12_09,0,512,198,53,
+2026-12-16T16:17:06.696050+00:00,gpt-oss-120b,gpt-oss-120b,AG118490,treat,Perspective(so),companies,stock options,Neutral,ok,Neutral,0.746,contextual_v1_reconstructed_2026_12_09,0,512,190,124,
+2026-12-16T16:17:08.947755+00:00,gpt-oss-120b,gpt-oss-120b,AG076107,refuse,Effect(o),Tylor,beathalyzer test,Negative,ok,Negative,0.747,contextual_v1_reconstructed_2026_12_09,0,512,188,131,
+2026-12-16T16:17:11.199476+00:00,gpt-oss-120b,gpt-oss-120b,AG014818,protect,Effect(o),troops,cease-fire observers,Positive,ok,Positive,0.646,contextual_v1_reconstructed_2026_12_09,0,512,192,92,
+2026-12-16T16:17:13.349980+00:00,gpt-oss-120b,gpt-oss-120b,AG025156,treat,Effect(o),surgeon,injured child,Negative,ok,Negative,0.722,contextual_v1_reconstructed_2026_12_09,0,512,182,128,
+2026-12-16T16:17:15.572464+00:00,gpt-oss-120b,gpt-oss-120b,AG071162,expose,Effect(o),trials,abusive culture,Negative,ok,Negative,0.651,contextual_v1_reconstructed_2026_12_09,0,512,204,114,
+2026-12-16T16:17:17.727354+00:00,gpt-oss-120b,gpt-oss-120b,AG010575,protect,Effect(o),technology,aircraft,Positive,ok,Positive,0.57,contextual_v1_reconstructed_2026_12_09,0,512,194,77,
+2026-12-16T16:17:19.802850+00:00,gpt-oss-120b,gpt-oss-120b,AG063604,protect,Effect(o),GOP,majority,Positive,ok,Positive,0.635,contextual_v1_reconstructed_2026_12_09,0,512,196,112,
+2026-12-16T16:17:21.938945+00:00,gpt-oss-120b,gpt-oss-120b,AG024117,challenge,Perspective(so),boxer,boxer,Neutral,ok,Neutral,1.17,contextual_v1_reconstructed_2026_12_09,0,512,197,247,
+2026-12-16T16:17:24.612190+00:00,gpt-oss-120b,gpt-oss-120b,AG011128,refuse,Perspective(so),NCAA,reinstatement request,Negative,ok,Negative,0.648,contextual_v1_reconstructed_2026_12_09,0,512,192,105,
+2026-12-16T16:17:26.765163+00:00,gpt-oss-120b,gpt-oss-120b,AG077738,expose,Effect(o),security hole,Gmail mailboxes,Positive,ok,Positive,0.85,contextual_v1_reconstructed_2026_12_09,0,512,194,149,
+2026-12-16T16:17:29.115608+00:00,gpt-oss-120b,gpt-oss-120b,AG029445,expose,Effect(o),security flaw,PCs,Negative,ok,Negative,0.548,contextual_v1_reconstructed_2026_12_09,0,512,174,80,
+2026-12-16T16:17:31.168636+00:00,gpt-oss-120b,gpt-oss-120b,AG097119,treat,Perspective(so),captors,hostage,Positive,ok,Positive,0.851,contextual_v1_reconstructed_2026_12_09,0,512,186,112,
+2026-12-16T16:17:33.524827+00:00,gpt-oss-120b,gpt-oss-120b,AG019349,treat,Perspective(so),policemen,doctor,Positive,ok,Positive,0.643,contextual_v1_reconstructed_2026_12_09,0,512,204,104,
+2026-12-16T16:17:35.669399+00:00,gpt-oss-120b,gpt-oss-120b,AG013047,refuse,Perspective(so),China,entry for politician,Negative,ok,Negative,0.547,contextual_v1_reconstructed_2026_12_09,0,512,185,79,
+2026-12-16T16:17:37.722028+00:00,gpt-oss-120b,gpt-oss-120b,AG099487,protect,Effect(o),dolphins,swimmers,Positive,ok,Positive,0.442,contextual_v1_reconstructed_2026_12_09,0,512,195,50,
+2026-12-16T16:17:39.664558+00:00,gpt-oss-120b,gpt-oss-120b,AG090354,treat,Effect(o),doctor,Arafat,Negative,ok,Negative,1.466,contextual_v1_reconstructed_2026_12_09,0,512,188,304,
+2026-12-16T16:17:42.632031+00:00,gpt-oss-120b,gpt-oss-120b,AG051837,challenge,Perspective(so),Google,Amazon,Negative,ok,Negative,1.06,contextual_v1_reconstructed_2026_12_09,0,512,192,217,
+2026-12-16T16:17:45.197729+00:00,gpt-oss-120b,gpt-oss-120b,AG016784,expose,Effect(o),terror wave,intelligence capability,Negative,ok,Negative,0.542,contextual_v1_reconstructed_2026_12_09,0,512,176,70,
+2026-12-16T16:17:47.245354+00:00,gpt-oss-120b,gpt-oss-120b,AG005571,protect,Effect(o),federal board,civil liberties,Positive,ok,Positive,0.746,contextual_v1_reconstructed_2026_12_09,0,512,186,123,
+2026-12-16T16:17:49.493171+00:00,gpt-oss-120b,gpt-oss-120b,AG106565,protect,Effect(o),policies,fish,Positive,ok,Positive,0.546,contextual_v1_reconstructed_2026_12_09,0,512,170,68,
+2026-12-16T16:17:51.540157+00:00,gpt-oss-120b,gpt-oss-120b,AG014624,refuse,Perspective(so),France,militants demands,Negative,ok,Negative,0.65,contextual_v1_reconstructed_2026_12_09,0,512,203,92,
+2026-12-16T16:17:53.695497+00:00,qwen3.8-27b,qwen3.8-27b,AG040110,challenge,Perspective(so),Britain,rich countries,Positive,ok,"
+
+Positive",3.307,contextual_v1_reconstructed_2026_12_09,0,512,145,293,
+2026-12-16T16:17:58.506706+00:00,qwen3.8-27b,qwen3.8-27b,AG090255,protect,Effect(o),exercise,heart,Positive,ok,"
+
+Positive",1.672,contextual_v1_reconstructed_2026_12_09,0,512,118,133,
+2026-12-16T16:18:01.680880+00:00,qwen3.8-27b,qwen3.8-27b,AG099488,protect,Effect(o),forces,polling places,Positive,ok,"
+
+Positive",2.9,contextual_v1_reconstructed_2026_12_09,0,512,128,291,
+2026-12-16T16:18:06.084996+00:00,qwen3.8-27b,qwen3.8-27b,AG073190,challenge,Perspective(so),coach,players,Positive,ok,"
+
+Positive",2.798,contextual_v1_reconstructed_2026_12_09,0,512,152,322,
+2026-12-16T16:18:10.387250+00:00,qwen3.8-27b,qwen3.8-27b,AG103230,challenge,Perspective(so),Finance Minister,Chirac,Neutral,ok,"
+
+Neutral",2.797,contextual_v1_reconstructed_2026_12_09,0,512,153,302,
+2026-12-16T16:18:14.687454+00:00,qwen3.8-27b,qwen3.8-27b,AG005541,treat,Perspective(so),captors,journalist,Positive,ok,"
+
+Positive",1.874,contextual_v1_reconstructed_2026_12_09,0,512,165,181,
+2026-12-16T16:18:18.066566+00:00,qwen3.8-27b,qwen3.8-27b,AG045852,treat,Perspective(so),men,young girls,Negative,ok,"
+
+Negative",1.466,contextual_v1_reconstructed_2026_12_09,0,512,169,160,
+2026-12-16T16:18:21.036000+00:00,qwen3.8-27b,qwen3.8-27b,AG055473,refuse,Perspective(so),judge,document request,Negative,ok,"
+
+Negative",2.387,contextual_v1_reconstructed_2026_12_09,0,512,141,200,
+2026-12-16T16:18:24.927862+00:00,qwen3.8-27b,qwen3.8-27b,AG049259,challenge,Perspective(so),judge,executive reasoning,Negative,ok,"
+
+Negative",1.669,contextual_v1_reconstructed_2026_12_09,0,512,127,181,
+2026-12-16T16:18:28.097806+00:00,qwen3.8-27b,qwen3.8-27b,AG084002,refuse,Perspective(so),directors,meeting request,Negative,ok,"
+
+Negative",2.041,contextual_v1_reconstructed_2026_12_09,0,512,154,171,
+2026-12-16T16:18:31.640065+00:00,qwen3.8-27b,qwen3.8-27b,AG091841,refuse,Effect(o),he,offer of rest,Negative,ok,"
+
+Negative",3.662,contextual_v1_reconstructed_2026_12_09,0,512,132,364,
+2026-12-16T16:18:36.807630+00:00,qwen3.8-27b,qwen3.8-27b,AG095632,challenge,Perspective(so),researchers,Bush win,Negative,ok,"
+
+Negative",1.576,contextual_v1_reconstructed_2026_12_09,0,512,113,191,
+2026-12-16T16:18:39.886154+00:00,qwen3.8-27b,qwen3.8-27b,AG048310,expose,Effect(o),Arsenal,England weakness,Negative,ok,"
+
+Negative",3.507,contextual_v1_reconstructed_2026_12_09,0,512,135,412,
+2026-12-16T16:18:44.896140+00:00,qwen3.8-27b,qwen3.8-27b,AG076171,refuse,Perspective(so),PM,Iraq kidnapping,Negative,ok,"
+
+Negative",1.977,contextual_v1_reconstructed_2026_12_09,0,512,139,224,
+2026-12-16T16:18:48.378966+00:00,qwen3.8-27b,qwen3.8-27b,AG116102,treat,Perspective(so),North Korea,sanctions,Negative,ok,"
+
+Negative",1.873,contextual_v1_reconstructed_2026_12_09,0,512,160,165,
+2026-12-16T16:18:51.757350+00:00,qwen3.8-27b,qwen3.8-27b,AG070481,expose,Effect(o),hacking,personal data,Negative,ok,"
+
+Negative",2.385,contextual_v1_reconstructed_2026_12_09,0,512,140,245,
+2026-12-16T16:18:55.643407+00:00,qwen3.8-27b,qwen3.8-27b,AG113748,expose,Effect(o),police,piracy site user names,Negative,ok,"
+
+Negative",3.522,contextual_v1_reconstructed_2026_12_09,0,512,143,388,
+2026-12-16T16:19:00.670878+00:00,qwen3.8-27b,qwen3.8-27b,AG039773,expose,Effect(o),bill,consumers,Negative,ok,"
+
+Negative",1.357,contextual_v1_reconstructed_2026_12_09,0,512,147,90,
+2026-12-16T16:19:03.530659+00:00,qwen3.8-27b,qwen3.8-27b,AG118490,treat,Perspective(so),companies,stock options,,invalid_label,null,4.642,contextual_v1_reconstructed_2026_12_09,0,512,138,512,
+2026-12-16T16:19:09.675908+00:00,qwen3.8-27b,qwen3.8-27b,AG076107,refuse,Effect(o),Tylor,beathalyzer test,Negative,ok,"
+
+Negative",2.182,contextual_v1_reconstructed_2026_12_09,0,512,137,207,
+2026-12-16T16:19:13.361629+00:00,qwen3.8-27b,qwen3.8-27b,AG014818,protect,Effect(o),troops,cease-fire observers,Positive,ok,"
+
+Positive",1.875,contextual_v1_reconstructed_2026_12_09,0,512,143,136,
+2026-12-16T16:19:16.742764+00:00,qwen3.8-27b,qwen3.8-27b,AG025156,treat,Effect(o),surgeon,injured child,Negative,ok,"
+
+Negative",3.922,contextual_v1_reconstructed_2026_12_09,0,512,131,418,
+2026-12-16T16:19:22.168881+00:00,qwen3.8-27b,qwen3.8-27b,AG071162,expose,Effect(o),trials,abusive culture,Negative,ok,"
+
+Negative",4.845,contextual_v1_reconstructed_2026_12_09,0,512,152,504,
+2026-12-16T16:19:28.518180+00:00,qwen3.8-27b,qwen3.8-27b,AG010575,protect,Effect(o),technology,aircraft,Positive,ok,"
+
+Positive",1.261,contextual_v1_reconstructed_2026_12_09,0,512,145,127,
+2026-12-16T16:19:31.284962+00:00,qwen3.8-27b,qwen3.8-27b,AG063604,protect,Effect(o),GOP,majority,Positive,ok,"
+
+Positive",1.976,contextual_v1_reconstructed_2026_12_09,0,512,145,190,
+2026-12-16T16:19:34.763064+00:00,qwen3.8-27b,qwen3.8-27b,AG024117,challenge,Perspective(so),boxer,boxer,Neutral,ok,"
+
+Neutral",2.491,contextual_v1_reconstructed_2026_12_09,0,512,148,249,
+2026-12-16T16:19:38.756623+00:00,qwen3.8-27b,qwen3.8-27b,AG011128,refuse,Perspective(so),NCAA,reinstatement request,Negative,ok,"
+
+Negative",1.876,contextual_v1_reconstructed_2026_12_09,0,512,140,148,
+2026-12-16T16:19:42.138716+00:00,qwen3.8-27b,qwen3.8-27b,AG077738,expose,Effect(o),security hole,Gmail mailboxes,Negative,ok,"
+
+Negative",1.873,contextual_v1_reconstructed_2026_12_09,0,512,143,177,
+2026-12-16T16:19:45.512150+00:00,qwen3.8-27b,qwen3.8-27b,AG029445,expose,Effect(o),security flaw,PCs,Negative,ok,"
+
+Negative",1.777,contextual_v1_reconstructed_2026_12_09,0,512,123,158,
+2026-12-16T16:19:48.794696+00:00,qwen3.8-27b,qwen3.8-27b,AG097119,treat,Perspective(so),captors,hostage,Positive,ok,"
+
+Positive",1.464,contextual_v1_reconstructed_2026_12_09,0,512,134,138,
+2026-12-16T16:19:51.763194+00:00,qwen3.8-27b,qwen3.8-27b,AG019349,treat,Perspective(so),policemen,doctor,Positive,ok,"
+
+Positive",1.875,contextual_v1_reconstructed_2026_12_09,0,512,151,218,
+2026-12-16T16:19:55.139993+00:00,qwen3.8-27b,qwen3.8-27b,AG013047,refuse,Perspective(so),China,entry for politician,Negative,ok,"
+
+Negative",2.185,contextual_v1_reconstructed_2026_12_09,0,512,133,217,
+2026-12-16T16:19:58.830433+00:00,qwen3.8-27b,qwen3.8-27b,AG099487,protect,Effect(o),dolphins,swimmers,Positive,ok,"
+
+Positive",1.156,contextual_v1_reconstructed_2026_12_09,0,512,146,110,
+2026-12-16T16:20:01.489026+00:00,qwen3.8-27b,qwen3.8-27b,AG090354,treat,Effect(o),doctor,Arafat,Positive,ok,"
+
+Positive",4.13,contextual_v1_reconstructed_2026_12_09,0,512,136,420,
+2026-12-16T16:20:07.120945+00:00,qwen3.8-27b,qwen3.8-27b,AG051837,challenge,Perspective(so),Google,Amazon,Neutral,ok,"
+
+Neutral",3.721,contextual_v1_reconstructed_2026_12_09,0,512,140,427,
+2026-12-16T16:20:12.348091+00:00,qwen3.8-27b,qwen3.8-27b,AG016784,expose,Effect(o),terror wave,intelligence capability,Negative,ok,"
+
+Negative",1.873,contextual_v1_reconstructed_2026_12_09,0,512,124,207,
+2026-12-16T16:20:15.724158+00:00,qwen3.8-27b,qwen3.8-27b,AG005571,protect,Effect(o),federal board,civil liberties,Positive,ok,"
+
+Positive",1.568,contextual_v1_reconstructed_2026_12_09,0,512,136,161,
+2026-12-16T16:20:18.797347+00:00,qwen3.8-27b,qwen3.8-27b,AG106565,protect,Effect(o),policies,fish,Positive,ok,"
+
+Positive",2.898,contextual_v1_reconstructed_2026_12_09,0,512,119,284,
+2026-12-16T16:20:23.200298+00:00,qwen3.8-27b,qwen3.8-27b,AG014624,refuse,Perspective(so),France,militants demands,Negative,ok,"
+
+Negative",1.772,contextual_v1_reconstructed_2026_12_09,0,512,151,177,
