@@ -1,0 +1,10 @@
+Consider the verb "{verb}" used in an event with a subject X and an object Y.
+
+In general, what effect does the event have on Y?
+
+Choose exactly one label:
+Positive
+Neutral
+Negative
+
+Answer with only the label.
