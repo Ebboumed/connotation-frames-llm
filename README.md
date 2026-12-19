@@ -2,75 +2,165 @@
 
 **Independent Study | Indiana University Indianapolis | December 2026**
 
-This project studies whether instruction-following large language models (LLMs) can identify **implicit connotations**: attitudes and effects suggested by an action even when they are not stated directly. We evaluate two related tasks using the Connotation Frames resource of Rashkin et al. (2016) and a small, human-annotated sample of sentences from AG News.
+## Overview
 
-## Research questions
+This project investigates whether large language models (LLMs) can recognize implicit connotations conveyed by verbs. We evaluate models on two related tasks: predicting the typical connotation of an isolated verb and interpreting connotation within a news sentence.
 
-1. Can LLMs reproduce published human judgments about the typical effect of an isolated verb?
-2. Can LLMs identify implied effects and attitudes when a verb occurs in a real sentence?
-3. What do model disagreements, human annotation uncertainty, and invalid responses reveal about evaluation reliability?
+Our experiments build on the Connotation Frames resource introduced by Rashkin et al. (2016). We focus on two dimensions:
 
-## Tasks and data
+- **Effect(o):** The implied positive, neutral, or negative effect of an action on its target.
+- **Perspective(so):** The implied attitude of the actor toward the target.
 
-**Lexical task.** We selected **90 verbs** from the published Connotation Frames resource: 30 each with Positive, Neutral, and Negative reference labels for **Effect(o)**, the implied effect of an event on its target.
+## Datasets
 
-**Contextual task.** We searched AG News for occurrences of 19 selected verbs, yielding 12,476 candidate sentences (12,467 after cleaning and deduplication). Sentence embeddings and clustering supported selection of 20 diverse contexts per verb (380 candidates). We then constructed an exploratory set of **40 sentences** involving five verbs: *challenge, expose, protect, refuse,* and *treat*. Of these 40 evaluation items, **20 were assigned Effect(o)** and **20 Perspective(so)** (the actor's implied attitude toward the target). This was a deliberately selected sample, not a random sample representative of all news text.
+### Lexical evaluation
 
-Two annotators independently labeled the 40 assigned items and checked the actor and target. A third reviewer examined their judgments and supplied reviewed labels. The third reviewer's labels are the primary contextual reference; a provisional human-majority comparison is reported separately. The initial annotators agreed on 27 of 39 comparable items (69.2%).
+We evaluated five language models on 90 verbs selected from Rashkin et al.'s Connotation Frames resource, with 30 verbs in each polarity category.
+
+The published human-derived labels served as the evaluation reference.
+
+### Contextual evaluation
+
+We selected 40 sentences from AG News involving five verbs: *challenge, expose, protect, refuse,* and *treat*.
+
+Each sentence was evaluated on one assigned dimension: 20 items for Effect(o) and 20 for Perspective(so).
+
+Two annotators independently labeled the sentences. A third reviewer examined their annotations, resolved disagreements where possible, and finalized the actor and target assignments.
+
+After reviewing the participant assignments, we repeated the contextual evaluation for the four IU models using the finalized roles. The corrected experiment provides the main IU contextual results.
 
 ## Models
 
-Four models were evaluated through Indiana University's REALLMS platform:
+Four models were evaluated using Indiana University's REALLMS platform:
 
 - `gemma-4-31B-it`
 - `glm-5.3-flash`
 - `gpt-oss-120b`
 - `qwen3.8-27b`
 
-A separate experiment evaluated `Qwen3-4B-Instruct-2507`. The separate Qwen run used a related but not identical contextual prompt and different generation settings, so scores should not be interpreted as a fully controlled model comparison. The experiments used prompting rather than task-specific fine-tuning.
+We also evaluated `Qwen3-4B-Instruct-2507` separately in Google Colab.
 
-## Main findings
+The separate Qwen experiment used different prompting and generation configurations. Its contextual results were not rerun with the corrected participant assignments.
 
-- In the lexical evaluation, the four IU models' reported agreement with the published reference labels ranged from **60.0% to 67.9%**; the separate Qwen3-4B run achieved **61.1%**.
-- In the contextual evaluation, agreement with the third reviewer's labels ranged from **80.0% to 94.4%** for valid IU-model outputs; Qwen3-4B achieved **72.5%**.
-- Models sometimes agreed with each other while disagreeing with the published labels, and Neutral cases were particularly challenging.
-- Contextual scores are **not evidence of a causal improvement from adding context**: the two evaluations used different examples, dimensions, and human reference procedures.
+## Results
 
-**Verification status:** The IU lexical summary statistics were recovered from an earlier analysis and must be independently checked against the raw 90-verb prediction records before an external research submission. Invalid outputs and the small contextual sample also limit interpretation.
+### Lexical evaluation — 90 verbs
 
-## Repository contents
+| Model | Valid-only accuracy | Overall accuracy |
+|---|---:|---:|
+| Gemma-4-31B-IT | 67.9% | 63.3% |
+| GLM-5.3-Flash | 65.2% | 64.4% |
+| GPT-OSS-120B | 63.3% | 63.3% |
+| Qwen3.8-27B | 60.0% | 60.0% |
+| Qwen3-4B | 61.1% | 61.1% |
 
-The public repository is intended to include:
+### Contextual evaluation — 40 sentences
 
-- `data/`: the final lexical and contextual evaluation inputs, and human annotation records where sharing is permitted;
-- `prompts/`: prompts used for the final experiments;
-- `scripts/`: data preparation and annotation-analysis scripts required for reproduction;
-- `run_reallms_connotation.py` and `run_reallms_verb_pilot.py`: model evaluation scripts;
-- `results/`: raw predictions and final analyses, including invalid outputs;
-- `paper/`: the research report, if included.
+| Model | Valid-only accuracy | Overall accuracy | Cohen's κ |
+|---|---:|---:|---:|
+| Gemma-4-31B-IT | 94.7% | 90.0% | 0.899 |
+| GLM-5.3-Flash | 84.2% | 80.0% | 0.682 |
+| GPT-OSS-120B | 82.5% | 82.5% | 0.685 |
+| Qwen3.8-27B | 91.9% | 85.0% | 0.849 |
+| Qwen3-4B (original run) | 72.5% | 72.5% | 0.485 |
 
-Not every intermediate candidate file is needed in the public repository. **File availability and exact paths should be checked against the final published tree.**
+Valid-only accuracy excludes invalid responses. Overall accuracy counts invalid responses as incorrect. Cohen's κ is calculated using valid predictions.
 
-## Reproducibility
+### Matched-verb Effect(o) comparison
 
-1. Install the Python dependencies used by the retained scripts (record their verified versions in `requirements.txt`).
-2. Obtain the source data in accordance with the original dataset licenses and access terms.
-3. Inspect the retained scripts and prompts for the required paths, model access, and configuration.
-4. Recreate the evaluation inputs or use the released final inputs, then run the lexical and contextual model evaluations.
-5. Recalculate agreement scores from the saved predictions, preserving invalid responses and the distinction between reviewed labels and provisional majority labels.
+We conducted an additional experiment involving four verbs: *protect, expose, refuse,* and *treat*.
 
-Exact shell commands and software versions will be added once the scripts and dependencies are verified. Access to IU REALLMS may be required to rerun the IU models; saved predictions permit offline analysis.
+The lexical predictions were compared with Rashkin's published Effect(o) labels, while the contextual predictions were evaluated against the third reviewer's labels for 20 sentences containing those verbs.
 
-## Data sharing and privacy
+| IU model | Four isolated verbs | 20 contextual sentences |
+|---|---:|---:|
+| Gemma-4-31B-IT | 75.0% | 100.0% |
+| GLM-5.3-Flash | 75.0% | 80.0% |
+| GPT-OSS-120B | 75.0% | 85.0% |
+| Qwen3.8-27B | 75.0% | 85.0% |
 
-Do not commit API keys, access tokens, local credentials, or private IU infrastructure configuration. Check the redistribution terms of Connotation Frames and AG News before publishing their contents. Obtain consent before publicly sharing annotators' identifiable files; anonymize filenames and metadata if appropriate.
+Although contextual agreement was higher, the evaluations use different reference-label procedures and numbers of examples. These results do not establish that sentence context alone improves accuracy.
+
+## Repository Structure
+
+```text
+dataset/
+  recovered_90_verbs.csv
+  additional_lexical_3verbs.csv
+  reallms_contextual_40_input.csv
+  reallms_contextual_40_corrected.csv
+  reallms_verb_predictions_final.csv
+  Disagreement_review - Loay.csv
+  human_annotation_comparison.csv
+  agnews_sentence_annotation_Hamza.xlsx
+  agnews_sentence_annotation_Mohamed.xlsx
+
+prompts/
+  effect_o_zero_shot.txt
+
+result/
+  reallms_predictions.csv
+  reallms_contextual_40_corrected_predictions.csv
+  additional_lexical_3verbs_predictions.csv
+  qwen3_4b_effect_o_pilot_results.csv
+  qwen_contextual_predictions.csv
+
+script/
+  evaluate_research.py
+  evaluate_research_corrected.py
+  run_reallms_verb_pilot.py
+  run_reallms_connotation.py
+  IS_Pilot.ipynb
+```
+
+Additional data-preparation scripts and intermediate data files are also included.
+
+The original contextual inputs and predictions are retained to document the experiment before participant corrections. The corrected files support the final IU contextual results.
+
+The 90-verb input list was reconstructed from the saved IU prediction records and the published lexicon. The Qwen3-4B lexical prediction file was recovered from the original Colab notebook outputs.
+
+## Reproducing the Evaluation
+
+The main reported results can be recalculated from the saved prediction files without calling the models again.
+
+From the repository root, install pandas if necessary:
+
+```bash
+python -m pip install pandas
+```
+
+To reproduce the original lexical and contextual evaluation:
+
+```bash
+python script/evaluate_research.py
+```
+
+To reproduce the lexical results and corrected IU contextual evaluation:
+
+```bash
+python script/evaluate_research_corrected.py
+```
+
+The second script also displays the original Qwen3-4B contextual results, since that model was not rerun after the participant corrections.
+
+The scripts report accuracy, Cohen's κ, invalid predictions, and class-specific recall. The matched four-verb comparison is documented in the research results and associated CSV files; it is not yet automated by these evaluation scripts.
+
+Reproducing model inference requires access to the appropriate models and compatible generation environments. The saved predictions support independent recalculation of the evaluation metrics.
+
+## Limitations
+
+The contextual evaluation contains only 40 selected sentences, including five Neutral examples. The sample is exploratory and is not representative of all news language.
+
+The lexical and contextual tasks use different human reference procedures, and the separate Qwen3-4B experiment used different settings.
+
+The results should therefore be interpreted as agreement with the selected human references, rather than proof of complete connotation understanding or a causal benefit from sentence context.
 
 ## References
 
-- Rashkin, H., Singh, S., & Choi, Y. (2016). [Connotation Frames: A Data-Driven Investigation](https://aclanthology.org/P16-1030/). ACL.
-- Sap, M., Prasettio, M. C., Holtzman, A., Rashkin, H., & Choi, Y. (2017). [Connotation Frames of Power and Agency in Modern Films](https://aclanthology.org/D17-1247/). EMNLP.
-- Zhang, X., Zhao, J., & LeCun, Y. (2015). [Character-level Convolutional Networks for Text Classification](https://arxiv.org/abs/1509.01626). NeurIPS. (AG News dataset source.)
+Rashkin, H., Singh, S., & Choi, Y. (2016). [Connotation Frames: A Data-Driven Investigation](https://aclanthology.org/P16-1030/).
 
-## Status
+Zhang, X., Zhao, J., & LeCun, Y. (2015). [Character-level Convolutional Networks for Text Classification](https://arxiv.org/abs/1509.01626).
 
-Exploratory independent-study research. The repository is a research artifact, not a validated benchmark or a claim of causal effects from context.
+## Research Status
+
+Exploratory independent-study research. Experimental data, predictions, and evaluation scripts are provided to support verification and further research.
