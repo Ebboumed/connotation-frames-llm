@@ -1,0 +1,4 @@
+verb,human_score,human_label
+refuse,-0.533333333333,Negative
+protect,0.866666666667,Positive
+treat,0.933333333333,Positive
